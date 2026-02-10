@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  text-align: center;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#openBtn {
+  background: white;
+  color: #ff4d6d;
+}
+
+#openBtn:hover {
+  transform: scale(1.1);
+}
+
+.hidden {
+  display: none;
+}
+
+.ink-text {
+  font-size: 42px;
+  color: white;
+  margin-bottom: 20px;
+  animation: inkReveal 2s ease forwards;
+}
+
+@keyframes inkReveal {
+  from {
+    opacity: 0;
+    letter-spacing: 10px;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 2px;
+  }
+}
+
+.buttons button {
+  margin: 10px;
+}
+
+#yesBtn {
+  background: #fff;
+  color: #ff4d6d;
+}
+
+#noBtn {
+  background: #ff4d6d;
+  color: white;
+}
+
+.photos {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.photos img {
+  width: 150px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+#storyImg {
+  width: 200px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px
+}
